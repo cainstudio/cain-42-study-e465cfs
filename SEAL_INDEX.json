@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e465-cfs-calibrated-forecast-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/",
+   "decision_id": "fd_7e8177196b384085a4c16ca1",
+   "ip_flagged": 0,
+   "merkle_root": "94de42eea2ac3a9e56373d5b7650d15b9315a7424a1a8ff08c80daf2d25fb768",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000803",
+   "seal_number": 803,
+   "sealed_at": "2026-11-28T19:25:19Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}
